@@ -1810,6 +1810,7 @@
   "/items/qdc4pq0iti1mprknmeug3tn4q",
   "/items/qdcofc9psqwuafchop826kqm4",
   "/items/qdh22n65gnx3048bvxtdxubgz",
+  "/items/qe1h5eqi6m3unjuya4fxz8o90",
   "/items/qeme7m2perouqbint7uu18toy",
   "/items/qez1jmd7inhwehlydnusisji0",
   "/items/qf5nmqvugcz4wsjqb2awby85m",
@@ -2849,6 +2850,7 @@
   "/story/158d4a10-3f91-457c-979c-b648d04927ab",
   "/story/160d6819-a79c-43b9-8f4d-f4d07af97691",
   "/story/16398ee2-96b9-48e2-88df-693b0f589217",
+  "/story/1679fa07-87bd-4b48-8acf-f767619a6bad",
   "/story/16d2a52b-ac8e-4249-a5df-a840071861bf",
   "/story/1724dd3f-22bb-4880-8d79-7e599fec40ea",
   "/story/182de938-9e76-41e0-b3c0-44d760a596f4",
@@ -2935,6 +2937,7 @@
   "/story/3d3c0a15-eba7-480c-90f8-8531d1ebd478",
   "/story/3d9d50e2-2dc9-46d5-b51a-c0cad7226941",
   "/story/3e485d34-daba-4ffa-bf6b-5c602e03fafc",
+  "/story/3ec0d0c9-be9f-4f1e-ab21-827d742c509b",
   "/story/3f54f035-5c16-4024-a941-18dd3882a230",
   "/story/3f6c2cda-20d6-48ae-bc63-54a833409b13",
   "/story/3fbf8d89-bb03-4a07-bdde-c571d790361b",
@@ -3168,7 +3171,6 @@
   "/story/be2b9f82-ed8d-47d0-a116-ddae6e69fa0a",
   "/story/bec68912-451f-4eaf-b1aa-ff73db7ae992",
   "/story/bfedb4ae-8fd9-4781-acb7-8526b5229a55",
-  "/story/c0cb3e7d-d5e9-4907-8081-542821326ada",
   "/story/c2285b79-fa8b-4170-bf49-3f6e46c94ac4",
   "/story/c3015913-c2a5-460f-bc8c-5abb050f854d",
   "/story/c3072d07-30a7-41cf-bb0f-20cc58326c24",
@@ -3178,7 +3180,6 @@
   "/story/c6657beb-f7f1-4c70-9eb0-2663ff5cd397",
   "/story/c6d279fc-ab45-4d7e-89be-2e8df4efda25",
   "/story/c6fcb22a-57bc-46a4-a90a-e70e8fbba550",
-  "/story/c700e746-b44a-48b7-a031-fc7989f53342",
   "/story/c75ae731-47ab-41aa-8b16-a4f632e4d544",
   "/story/c7a28ac2-a850-4b2c-adae-ab65e51e66c1",
   "/story/c7a3211a-2f75-4d4a-8ff7-8f8cc3f4823b",
@@ -4055,9 +4056,9 @@
   "/weekly/2026-W48",
   "/weekly/2026-W49"
  ],
- "count": 4054,
- "assets": 3395,
+ "count": 4055,
+ "assets": 3396,
  "prefix": "/thinkhot",
  "leftover_api_refs": 0,
- "seconds": 30.4
+ "seconds": 37.7
 }
