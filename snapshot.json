@@ -613,7 +613,12 @@
   "/items/e61t7ty9w97egrdwgobwd6bqi",
   "/items/e6884ainj3joqii6f1zbn015i",
   "/items/e6bzwtl9sgysjz4ir2zrh7x2o",
+  "/items/e6m8vy8cfb2m6ajcsjeesl1gv",
+  "/items/e6op2hbzicf0vicz3umcnnyew",
+  "/items/e6x8u3bocmvvr3yg61acoiwvu",
+  "/items/e72jfpr5dc96t53mib6d2x0g1",
   "/items/e74ffa8jgnoxazjpmqio64ul0",
+  "/items/e7hsev9zrx77bqnhl9de09kb9",
   "/items/e7v923mphcfmyymebdxm2hyiw",
   "/items/e7xrhjz9rn93hk3yral5oq0da",
   "/items/e8pgzwe7hflxiic5685l7d963",
@@ -4380,9 +4385,9 @@
   "/weekly/2026-W49",
   "/weekly/2026-W50"
  ],
- "count": 4379,
- "assets": 3655,
+ "count": 4384,
+ "assets": 3660,
  "prefix": "/thinkhot",
  "leftover_api_refs": 0,
- "seconds": 341.5
+ "seconds": 41.6
 }
