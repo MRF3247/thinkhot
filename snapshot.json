@@ -3689,7 +3689,6 @@
   "/topics/education/page/10",
   "/topics/education/page/11",
   "/topics/education/page/12",
-  "/topics/education/page/2",
   "/topics/education/page/3",
   "/topics/education/page/4",
   "/topics/education/page/5",
@@ -4385,9 +4384,9 @@
   "/weekly/2026-W49",
   "/weekly/2026-W50"
  ],
- "count": 4384,
+ "count": 4383,
  "assets": 3660,
  "prefix": "/thinkhot",
  "leftover_api_refs": 0,
- "seconds": 51.8
+ "seconds": 192.6
 }
